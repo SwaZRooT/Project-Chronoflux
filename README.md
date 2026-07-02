@@ -26,3 +26,6 @@ Ensure you have Python installed, then clone the repository and run the followin
 1. **Install Dependencies:**
    ```bash
    pip install -r requirements.txt
+2. **Launch the Time Machine Dashboard:**
+   ```bash
+   streamlit run app.py
